@@ -1,0 +1,1682 @@
+{
+  "version": "1.1.0",
+  "name": "Finance Icons Registry",
+  "description": "Open registry of fintech payment icons. Add new icons by contributing to this repo.",
+  "updatedAt": "2026-05-17",
+  "categories": [
+    {
+      "id": "banks",
+      "label": "Banks",
+      "icons": [
+        {
+          "slug": "sbi",
+          "name": "State Bank of India",
+          "tags": [
+            "india",
+            "psu"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/sbi.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/sbi.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/sbi.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/sbi.png"
+        },
+        {
+          "slug": "hdfc",
+          "name": "HDFC Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/hdfc.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/hdfc.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/hdfc.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/hdfc.png"
+        },
+        {
+          "slug": "icici",
+          "name": "ICICI Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/icici.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/icici.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/icici.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/icici.png"
+        },
+        {
+          "slug": "axis",
+          "name": "Axis Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/axis.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/axis.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/axis.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/axis.png"
+        },
+        {
+          "slug": "kotak",
+          "name": "Kotak Mahindra Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/kotak.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/kotak.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/kotak.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/kotak.png"
+        },
+        {
+          "slug": "pnbc",
+          "name": "Punjab National Bank",
+          "tags": [
+            "india",
+            "psu"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/pnbc.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/pnbc.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/pnbc.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/pnbc.png"
+        },
+        {
+          "slug": "canara",
+          "name": "Canara Bank",
+          "tags": [
+            "india",
+            "psu"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/canara.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/canara.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/canara.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/canara.png"
+        },
+        {
+          "slug": "union",
+          "name": "Union Bank of India",
+          "tags": [
+            "india",
+            "psu"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/union.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/union.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/union.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/union.png"
+        },
+        {
+          "slug": "boi",
+          "name": "Bank of India",
+          "tags": [
+            "india",
+            "psu"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/boi.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/boi.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/boi.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/boi.png"
+        },
+        {
+          "slug": "bom",
+          "name": "Bank of Maharashtra",
+          "tags": [
+            "india",
+            "psu"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/bom.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/bom.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/bom.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/bom.png"
+        },
+        {
+          "slug": "indian",
+          "name": "Indian Bank",
+          "tags": [
+            "india",
+            "psu"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/indian.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/indian.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/indian.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/indian.png"
+        },
+        {
+          "slug": "iob",
+          "name": "Indian Overseas Bank",
+          "tags": [
+            "india",
+            "psu"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/iob.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/iob.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/iob.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/iob.png"
+        },
+        {
+          "slug": "uco",
+          "name": "UCO Bank",
+          "tags": [
+            "india",
+            "psu"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/uco.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/uco.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/uco.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/uco.png"
+        },
+        {
+          "slug": "cbi",
+          "name": "Central Bank of India",
+          "tags": [
+            "india",
+            "psu"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/cbi.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/cbi.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/cbi.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/cbi.png"
+        },
+        {
+          "slug": "federal",
+          "name": "Federal Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/federal.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/federal.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/federal.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/federal.png"
+        },
+        {
+          "slug": "indusind",
+          "name": "IndusInd Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/indusind.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/indusind.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/indusind.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/indusind.png"
+        },
+        {
+          "slug": "yes",
+          "name": "Yes Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/yes.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/yes.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/yes.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/yes.png"
+        },
+        {
+          "slug": "idfc",
+          "name": "IDFC First Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/idfc.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/idfc.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/idfc.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/idfc.png"
+        },
+        {
+          "slug": "rbl",
+          "name": "RBL Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/rbl.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/rbl.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/rbl.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/rbl.png"
+        },
+        {
+          "slug": "aus",
+          "name": "AU Small Finance Bank",
+          "tags": [
+            "india",
+            "sfb"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/aus.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/aus.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/aus.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/aus.png"
+        },
+        {
+          "slug": "bdnc",
+          "name": "Bandhan Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/bdnc.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/bdnc.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/bdnc.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/bdnc.png"
+        },
+        {
+          "slug": "bobc",
+          "name": "Bank of Baroda",
+          "tags": [
+            "india",
+            "psu"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/bobc.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/bobc.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/bobc.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/bobc.png"
+        },
+        {
+          "slug": "csb",
+          "name": "CSB Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/csb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/csb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/csb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/csb.png"
+        },
+        {
+          "slug": "cub",
+          "name": "City Union Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/cub.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/cub.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/cub.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/cub.png"
+        },
+        {
+          "slug": "dbs",
+          "name": "DBS Bank",
+          "tags": [
+            "india",
+            "international"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/dbs.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/dbs.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/dbs.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/dbs.png"
+        },
+        {
+          "slug": "deutsche",
+          "name": "Deutsche Bank",
+          "tags": [
+            "india",
+            "international"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/deutsche.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/deutsche.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/deutsche.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/deutsche.png"
+        },
+        {
+          "slug": "dhanlakshmi",
+          "name": "Dhanlakshmi Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/dhanlakshmi.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/dhanlakshmi.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/dhanlakshmi.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/dhanlakshmi.png"
+        },
+        {
+          "slug": "equitas",
+          "name": "Equitas Small Finance Bank",
+          "tags": [
+            "india",
+            "sfb"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/equitas.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/equitas.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/equitas.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/equitas.png"
+        },
+        {
+          "slug": "jkb",
+          "name": "J&K Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/jkb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/jkb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/jkb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/jkb.png"
+        },
+        {
+          "slug": "karnatka",
+          "name": "Karnataka Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/karnatka.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/karnatka.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/karnatka.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/karnatka.png"
+        },
+        {
+          "slug": "karur",
+          "name": "Karur Vysya Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/karur.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/karur.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/karur.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/karur.png"
+        },
+        {
+          "slug": "lvbc",
+          "name": "Lakshmi Vilas Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/lvbc.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/lvbc.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/lvbc.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/lvbc.png"
+        },
+        {
+          "slug": "saraswat",
+          "name": "Saraswat Bank",
+          "tags": [
+            "india",
+            "cooperative"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/saraswat.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/saraswat.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/saraswat.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/saraswat.png"
+        },
+        {
+          "slug": "scb",
+          "name": "Standard Chartered",
+          "tags": [
+            "india",
+            "international"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/scb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/scb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/scb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/scb.png"
+        },
+        {
+          "slug": "shivalik",
+          "name": "Shivalik Bank",
+          "tags": [
+            "india",
+            "sfb"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/shivalik.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/shivalik.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/shivalik.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/shivalik.png"
+        },
+        {
+          "slug": "sib",
+          "name": "South Indian Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/sib.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/sib.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/sib.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/sib.png"
+        },
+        {
+          "slug": "tammerc",
+          "name": "Tamilnad Mercantile Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/tammerc.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/tammerc.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/tammerc.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/tammerc.png"
+        },
+        {
+          "slug": "utk",
+          "name": "Utkarsh Small Finance Bank",
+          "tags": [
+            "india",
+            "sfb"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/utk.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/utk.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/utk.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/utk.png"
+        },
+        {
+          "slug": "idbi",
+          "name": "IDBI Bank",
+          "tags": [
+            "india",
+            "psu"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/idbi.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/idbi.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/idbi.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/idbi.png"
+        },
+        {
+          "slug": "citi",
+          "name": "Citi Bank",
+          "tags": [
+            "india",
+            "international"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/citi.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/citi.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/citi.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/citi.png"
+        },
+        {
+          "slug": "hsb",
+          "name": "HSBC",
+          "tags": [
+            "india",
+            "international"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/hsb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/hsb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/hsb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/hsb.png"
+        },
+        {
+          "slug": "usfb",
+          "name": "Ujjivan Small Finance Bank",
+          "tags": [
+            "india",
+            "sfb"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/usfb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/usfb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/usfb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/usfb.png"
+        },
+        {
+          "slug": "jnb",
+          "name": "Jana Small Finance Bank",
+          "tags": [
+            "india",
+            "sfb"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/jnb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/jnb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/jnb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/jnb.png"
+        },
+        {
+          "slug": "cob",
+          "name": "Cosmos Bank",
+          "tags": [
+            "india",
+            "cooperative"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/cob.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/cob.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/cob.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/cob.png"
+        },
+        {
+          "slug": "pnsb",
+          "name": "Punjab & Sind Bank",
+          "tags": [
+            "india",
+            "psu"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/pnsb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/pnsb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/pnsb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/pnsb.png"
+        },
+        {
+          "slug": "svcb",
+          "name": "Shamrao Vithal Co-op Bank",
+          "tags": [
+            "india",
+            "cooperative"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/svcb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/svcb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/svcb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/svcb.png"
+        },
+        {
+          "slug": "dcb",
+          "name": "DCB Bank",
+          "tags": [
+            "india",
+            "private"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/dcb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/dcb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/dcb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/dcb.png"
+        },
+        {
+          "slug": "fnc",
+          "name": "Fincare Bank",
+          "tags": [
+            "india",
+            "sfb"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/fnc.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/fnc.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/fnc.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/fnc.png"
+        },
+        {
+          "slug": "esaf",
+          "name": "ESAF Small Finance Bank",
+          "tags": [
+            "india",
+            "sfb"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/esaf.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/esaf.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/esaf.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/esaf.png"
+        },
+        {
+          "slug": "allahabad",
+          "name": "Allahabad Bank",
+          "tags": [
+            "india",
+            "psu"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/allahabad.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/allahabad.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/allahabad.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/allahabad.png"
+        },
+        {
+          "slug": "vijaya",
+          "name": "Vijaya Bank",
+          "tags": [
+            "india",
+            "psu"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/vijaya.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/vijaya.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/vijaya.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/vijaya.png"
+        },
+        {
+          "slug": "cpb",
+          "name": "Capital Small Finance Bank",
+          "tags": [
+            "india",
+            "sfb"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/cpb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/cpb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/cpb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/cpb.png"
+        },
+        {
+          "slug": "som",
+          "name": "SBM Bank India",
+          "tags": [
+            "india",
+            "international"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/som.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/som.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/som.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/som.png"
+        },
+        {
+          "slug": "srb",
+          "name": "Suryoday Small Finance Bank",
+          "tags": [
+            "india",
+            "sfb"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/srb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/srb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/srb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/srb.png"
+        },
+        {
+          "slug": "neb",
+          "name": "North East Small Finance Bank",
+          "tags": [
+            "india",
+            "sfb"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/neb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/neb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/neb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/neb.png"
+        },
+        {
+          "slug": "zob",
+          "name": "Zoroastrian Co-operative Bank",
+          "tags": [
+            "india",
+            "cooperative"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/zob.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/zob.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/zob.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/zob.png"
+        },
+        {
+          "slug": "vrb",
+          "name": "Varachha Co-operative Bank",
+          "tags": [
+            "india",
+            "cooperative"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/vrb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/vrb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/vrb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/vrb.png"
+        },
+        {
+          "slug": "tjb",
+          "name": "Thane Janata Sahakari Bank",
+          "tags": [
+            "india",
+            "cooperative"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/tjb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/tjb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/tjb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/tjb.png"
+        },
+        {
+          "slug": "tbb",
+          "name": "The Bharat Bank",
+          "tags": [
+            "india",
+            "cooperative"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/tbb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/tbb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/tbb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/tbb.png"
+        },
+        {
+          "slug": "nkb",
+          "name": "NKGSB Co-operative Bank",
+          "tags": [
+            "india",
+            "cooperative"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/nkb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/nkb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/nkb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/nkb.png"
+        },
+        {
+          "slug": "mgb",
+          "name": "Maharashtra Gramin Bank",
+          "tags": [
+            "india",
+            "regional-rural"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/mgb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/mgb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/mgb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/mgb.png"
+        },
+        {
+          "slug": "kvg",
+          "name": "Karnataka Vikas Grameena Bank",
+          "tags": [
+            "india",
+            "regional-rural"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/kvg.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/kvg.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/kvg.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/kvg.png"
+        },
+        {
+          "slug": "klb",
+          "name": "Kalyan Janata Sahakari Bank",
+          "tags": [
+            "india",
+            "cooperative"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/klb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/klb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/klb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/klb.png"
+        },
+        {
+          "slug": "jsb",
+          "name": "Janseva Sahakari Bank",
+          "tags": [
+            "india",
+            "cooperative"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/jsb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/jsb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/jsb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/jsb.png"
+        },
+        {
+          "slug": "bbk",
+          "name": "Bassein Catholic Co-operative Bank",
+          "tags": [
+            "india",
+            "cooperative"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/bbk.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/bbk.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/bbk.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/bbk.png"
+        },
+        {
+          "slug": "pkb",
+          "name": "Pravara Rural Bank",
+          "tags": [
+            "india",
+            "regional-rural"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/svg/pkb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/32/pkb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/64/pkb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/nb/128/pkb.png"
+        }
+      ]
+    },
+    {
+      "id": "cardschemes",
+      "label": "Card Schemes",
+      "icons": [
+        {
+          "slug": "visa",
+          "name": "Visa",
+          "tags": [
+            "global",
+            "card"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/card/svg/visa.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/card/32/visa.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/card/64/visa.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/card/128/visa.png"
+        },
+        {
+          "slug": "mastercard",
+          "name": "Mastercard",
+          "tags": [
+            "global",
+            "card"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/card/svg/mastercard.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/card/32/mastercard.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/card/64/mastercard.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/card/128/mastercard.png"
+        },
+        {
+          "slug": "rupay",
+          "name": "RuPay",
+          "tags": [
+            "india",
+            "card"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/card/svg/rupay.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/card/32/rupay.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/card/64/rupay.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/card/128/rupay.png"
+        },
+        {
+          "slug": "amex",
+          "name": "American Express",
+          "tags": [
+            "global",
+            "card"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/card/svg/amex.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/card/32/amex.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/card/64/amex.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/card/128/amex.png"
+        },
+        {
+          "slug": "maestro",
+          "name": "Maestro",
+          "tags": [
+            "global",
+            "card"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/card/svg/maestro.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/card/32/maestro.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/card/64/maestro.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/card/128/maestro.png"
+        },
+        {
+          "slug": "diners",
+          "name": "Diners Club",
+          "tags": [
+            "global",
+            "card"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/card/svg/diners.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/card/32/diners.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/card/64/diners.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/card/128/diners.png"
+        },
+        {
+          "slug": "discover",
+          "name": "Discover",
+          "tags": [
+            "global",
+            "card"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/card/svg/discover.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/card/32/discover.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/card/64/discover.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/card/128/discover.png"
+        },
+        {
+          "slug": "jcb",
+          "name": "JCB",
+          "tags": [
+            "global",
+            "card"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/card/svg/jcb.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/card/32/jcb.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/card/64/jcb.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/card/128/jcb.png"
+        },
+        {
+          "slug": "paypal",
+          "name": "PayPal",
+          "tags": [
+            "global",
+            "wallet"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/card/svg/paypal.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/card/32/paypal.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/card/64/paypal.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/card/128/paypal.png"
+        }
+      ]
+    },
+    {
+      "id": "upi",
+      "label": "UPI",
+      "icons": [
+        {
+          "slug": "gpay",
+          "name": "Google Pay",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/gpay.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/gpay.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/gpay.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/gpay.png"
+        },
+        {
+          "slug": "phonepe",
+          "name": "PhonePe",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/phonepe.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/phonepe.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/phonepe.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/phonepe.png"
+        },
+        {
+          "slug": "paytm",
+          "name": "Paytm",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/paytm.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/paytm.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/paytm.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/paytm.png"
+        },
+        {
+          "slug": "bhim",
+          "name": "BHIM UPI",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/bhim.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/bhim.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/bhim.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/bhim.png"
+        },
+        {
+          "slug": "amazon",
+          "name": "Amazon Pay",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/amazon.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/amazon.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/amazon.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/amazon.png"
+        },
+        {
+          "slug": "credpay",
+          "name": "CRED Pay",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/credpay.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/credpay.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/credpay.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/credpay.png"
+        },
+        {
+          "slug": "whatsapp",
+          "name": "WhatsApp Pay",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/whatsapp.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/whatsapp.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/whatsapp.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/whatsapp.png"
+        },
+        {
+          "slug": "payzapp",
+          "name": "PayZapp",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/payzapp.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/payzapp.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/payzapp.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/payzapp.png"
+        },
+        {
+          "slug": "airtel",
+          "name": "Airtel UPI",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/airtel.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/airtel.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/airtel.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/airtel.png"
+        },
+        {
+          "slug": "jio",
+          "name": "Jio UPI",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/jio.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/jio.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/jio.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/jio.png"
+        },
+        {
+          "slug": "fampay",
+          "name": "FamPay",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/fampay.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/fampay.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/fampay.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/fampay.png"
+        },
+        {
+          "slug": "navi",
+          "name": "Navi",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/navi.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/navi.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/navi.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/navi.png"
+        },
+        {
+          "slug": "jupiter",
+          "name": "Jupiter",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/jupiter.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/jupiter.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/jupiter.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/jupiter.png"
+        },
+        {
+          "slug": "mobikwik",
+          "name": "MobiKwik",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/mobikwik.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/mobikwik.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/mobikwik.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/mobikwik.png"
+        },
+        {
+          "slug": "freecharge",
+          "name": "FreeCharge",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/freecharge.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/freecharge.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/freecharge.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/freecharge.png"
+        },
+        {
+          "slug": "slice",
+          "name": "Slice",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/slice.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/slice.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/slice.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/slice.png"
+        },
+        {
+          "slug": "yono",
+          "name": "YONO SBI",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/yono.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/yono.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/yono.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/yono.png"
+        },
+        {
+          "slug": "moneyview",
+          "name": "MoneyView",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/moneyview.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/moneyview.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/moneyview.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/moneyview.png"
+        },
+        {
+          "slug": "niyo",
+          "name": "Niyo",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/niyo.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/niyo.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/niyo.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/niyo.png"
+        },
+        {
+          "slug": "supermoney",
+          "name": "SuperMoney",
+          "tags": [
+            "india",
+            "upi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/supermoney.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/supermoney.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/supermoney.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/supermoney.png"
+        }
+      ]
+    },
+    {
+      "id": "wallets",
+      "label": "Wallets",
+      "icons": [
+        {
+          "slug": "paytm",
+          "name": "Paytm Wallet",
+          "tags": [
+            "india",
+            "wallet"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/svg/paytm.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/32/paytm.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/64/paytm.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/128/paytm.png"
+        },
+        {
+          "slug": "phonepe",
+          "name": "PhonePe Wallet",
+          "tags": [
+            "india",
+            "wallet"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/svg/phonepe.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/32/phonepe.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/64/phonepe.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/128/phonepe.png"
+        },
+        {
+          "slug": "airtel",
+          "name": "Airtel Money",
+          "tags": [
+            "india",
+            "wallet"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/svg/airtel.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/32/airtel.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/64/airtel.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/128/airtel.png"
+        },
+        {
+          "slug": "amazon",
+          "name": "Amazon Pay Wallet",
+          "tags": [
+            "india",
+            "wallet"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/svg/amazon.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/32/amazon.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/64/amazon.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/128/amazon.png"
+        },
+        {
+          "slug": "mobikwik",
+          "name": "MobiKwik Wallet",
+          "tags": [
+            "india",
+            "wallet"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/svg/mobikwik.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/32/mobikwik.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/64/mobikwik.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/128/mobikwik.png"
+        },
+        {
+          "slug": "jio",
+          "name": "Jio Money",
+          "tags": [
+            "india",
+            "wallet"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/svg/jio.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/32/jio.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/64/jio.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/128/jio.png"
+        },
+        {
+          "slug": "freecharge",
+          "name": "FreeCharge Wallet",
+          "tags": [
+            "india",
+            "wallet"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/svg/freecharge.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/32/freecharge.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/64/freecharge.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/128/freecharge.png"
+        },
+        {
+          "slug": "ola",
+          "name": "Ola Money",
+          "tags": [
+            "india",
+            "wallet"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/svg/ola.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/32/ola.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/64/ola.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/128/ola.png"
+        },
+        {
+          "slug": "paypal",
+          "name": "PayPal",
+          "tags": [
+            "global",
+            "wallet"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/svg/paypal.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/32/paypal.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/64/paypal.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/128/paypal.png"
+        },
+        {
+          "slug": "payzapp",
+          "name": "PayZapp",
+          "tags": [
+            "india",
+            "wallet"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/svg/payzapp.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/32/payzapp.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/64/payzapp.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/128/payzapp.png"
+        }
+      ]
+    },
+    {
+      "id": "paylater",
+      "label": "Pay Later",
+      "icons": [
+        {
+          "slug": "lazypay",
+          "name": "LazyPay",
+          "tags": [
+            "india",
+            "bnpl"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/svg/lazypay.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/32/lazypay.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/64/lazypay.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/128/lazypay.png"
+        },
+        {
+          "slug": "simpl",
+          "name": "Simpl",
+          "tags": [
+            "india",
+            "bnpl"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/svg/simpl.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/32/simpl.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/64/simpl.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/128/simpl.png"
+        },
+        {
+          "slug": "hdfc",
+          "name": "HDFC Pay Later",
+          "tags": [
+            "india",
+            "bnpl"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/svg/hdfc.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/32/hdfc.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/64/hdfc.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/128/hdfc.png"
+        },
+        {
+          "slug": "kotak",
+          "name": "Kotak Pay Later",
+          "tags": [
+            "india",
+            "bnpl"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/svg/kotak.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/32/kotak.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/64/kotak.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/128/kotak.png"
+        },
+        {
+          "slug": "epaylater",
+          "name": "ePayLater",
+          "tags": [
+            "india",
+            "bnpl"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/svg/epaylater.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/32/epaylater.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/64/epaylater.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/128/epaylater.png"
+        },
+        {
+          "slug": "olapostpaid",
+          "name": "Ola Postpaid",
+          "tags": [
+            "india",
+            "bnpl"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/svg/olapostpaid.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/32/olapostpaid.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/64/olapostpaid.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/128/olapostpaid.png"
+        },
+        {
+          "slug": "zestmoneypaylater",
+          "name": "ZestMoney",
+          "tags": [
+            "india",
+            "bnpl"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/svg/zestmoneypaylater.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/32/zestmoneypaylater.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/64/zestmoneypaylater.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/128/zestmoneypaylater.png"
+        },
+        {
+          "slug": "mobikwik",
+          "name": "MobiKwik ZIP",
+          "tags": [
+            "india",
+            "bnpl"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/svg/mobikwik.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/32/mobikwik.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/64/mobikwik.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/128/mobikwik.png"
+        },
+        {
+          "slug": "ringpaylater",
+          "name": "Ring Pay Later",
+          "tags": [
+            "india",
+            "bnpl"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/svg/ringpaylater.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/32/ringpaylater.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/64/ringpaylater.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/128/ringpaylater.png"
+        }
+      ]
+    },
+    {
+      "id": "cardless",
+      "label": "Cardless EMI",
+      "icons": [
+        {
+          "slug": "flexipay",
+          "name": "FlexiPay",
+          "tags": [
+            "india",
+            "emi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/svg/flexipay.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/32/flexipay.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/64/flexipay.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/128/flexipay.png"
+        },
+        {
+          "slug": "snapmint",
+          "name": "Snapmint",
+          "tags": [
+            "india",
+            "emi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/svg/snapmint.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/32/snapmint.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/64/snapmint.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/128/snapmint.png"
+        },
+        {
+          "slug": "cashe",
+          "name": "CASHe",
+          "tags": [
+            "india",
+            "emi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/svg/cashe.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/32/cashe.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/64/cashe.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/128/cashe.png"
+        },
+        {
+          "slug": "kreditbee",
+          "name": "KreditBee",
+          "tags": [
+            "india",
+            "emi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/svg/kreditbee.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/32/kreditbee.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/64/kreditbee.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/128/kreditbee.png"
+        },
+        {
+          "slug": "hdfc",
+          "name": "HDFC Cardless EMI",
+          "tags": [
+            "india",
+            "emi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/svg/hdfc.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/32/hdfc.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/64/hdfc.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/128/hdfc.png"
+        },
+        {
+          "slug": "kotak",
+          "name": "Kotak Cardless EMI",
+          "tags": [
+            "india",
+            "emi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/svg/kotak.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/32/kotak.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/64/kotak.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/128/kotak.png"
+        },
+        {
+          "slug": "idfc",
+          "name": "IDFC Cardless EMI",
+          "tags": [
+            "india",
+            "emi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/svg/idfc.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/32/idfc.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/64/idfc.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/128/idfc.png"
+        },
+        {
+          "slug": "icici",
+          "name": "ICICI Cardless EMI",
+          "tags": [
+            "india",
+            "emi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/svg/icici.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/32/icici.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/64/icici.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/128/icici.png"
+        },
+        {
+          "slug": "federal",
+          "name": "Federal Cardless EMI",
+          "tags": [
+            "india",
+            "emi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/svg/federal.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/32/federal.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/64/federal.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/128/federal.png"
+        },
+        {
+          "slug": "tvscredit",
+          "name": "TVS Credit",
+          "tags": [
+            "india",
+            "emi"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/svg/tvscredit.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/32/tvscredit.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/64/tvscredit.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/128/tvscredit.png"
+        }
+      ]
+    },
+    {
+      "id": "aggregators",
+      "label": "Aggregators",
+      "icons": [
+        {
+          "slug": "cashfree",
+          "name": "Cashfree Payments",
+          "tags": [
+            "india",
+            "gateway"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/svg/cashfree.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/32/cashfree.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/64/cashfree.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/128/cashfree.png"
+        },
+        {
+          "slug": "razorpay",
+          "name": "Razorpay",
+          "tags": [
+            "india",
+            "gateway"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/svg/razorpay.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/32/razorpay.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/64/razorpay.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/128/razorpay.png"
+        },
+        {
+          "slug": "payu",
+          "name": "PayU",
+          "tags": [
+            "india",
+            "gateway"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/svg/payu.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/32/payu.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/64/payu.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/128/payu.png"
+        },
+        {
+          "slug": "ccavenue",
+          "name": "CCAvenue",
+          "tags": [
+            "india",
+            "gateway"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/svg/ccavenue.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/32/ccavenue.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/64/ccavenue.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/128/ccavenue.png"
+        },
+        {
+          "slug": "paytm",
+          "name": "Paytm PG",
+          "tags": [
+            "india",
+            "gateway"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/svg/paytm.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/32/paytm.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/64/paytm.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/128/paytm.png"
+        },
+        {
+          "slug": "phonepe",
+          "name": "PhonePe PG",
+          "tags": [
+            "india",
+            "gateway"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/svg/phonepe.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/32/phonepe.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/64/phonepe.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/128/phonepe.png"
+        },
+        {
+          "slug": "techprocess",
+          "name": "TechProcess",
+          "tags": [
+            "india",
+            "gateway"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/svg/techprocess.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/32/techprocess.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/64/techprocess.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/128/techprocess.png"
+        },
+        {
+          "slug": "easebuzz",
+          "name": "EaseBuzz",
+          "tags": [
+            "india",
+            "gateway"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/svg/easebuzz.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/32/easebuzz.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/64/easebuzz.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/128/easebuzz.png"
+        },
+        {
+          "slug": "stripe",
+          "name": "Stripe",
+          "tags": [
+            "global",
+            "gateway"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/svg/stripe.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/32/stripe.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/64/stripe.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/128/stripe.png"
+        },
+        {
+          "slug": "lyra",
+          "name": "Lyra",
+          "tags": [
+            "global",
+            "gateway"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/svg/lyra.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/32/lyra.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/64/lyra.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/128/lyra.png"
+        },
+        {
+          "slug": "atom",
+          "name": "Atom",
+          "tags": [
+            "india",
+            "gateway"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/svg/atom.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/32/atom.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/64/atom.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/128/atom.png"
+        },
+        {
+          "slug": "plural",
+          "name": "Plural",
+          "tags": [
+            "india",
+            "gateway"
+          ],
+          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/svg/plural.svg",
+          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/32/plural.png",
+          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/64/plural.png",
+          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/128/plural.png"
+        }
+      ]
+    }
+  ]
+}
