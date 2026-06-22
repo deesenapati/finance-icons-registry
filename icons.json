@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "name": "Finance Icons Registry",
   "description": "Open registry of fintech payment icons. Add new icons by contributing to this repo.",
   "updatedAt": "2026-06-22",
@@ -975,10 +975,10 @@
             "india",
             "upi"
           ],
-          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/amazon.svg",
-          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/amazon.png",
-          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/amazon.png",
-          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/amazon.png"
+          "svg": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/amazon.svg",
+          "png32": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/amazon_32.png",
+          "png64": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/amazon_64.png",
+          "png128": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/amazon_128.png"
         },
         {
           "slug": "credpay",
@@ -1011,10 +1011,10 @@
             "india",
             "upi"
           ],
-          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/payzapp.svg",
-          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/payzapp.png",
-          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/payzapp.png",
-          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/payzapp.png"
+          "svg": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/payzapp.svg",
+          "png32": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/payzapp_32.png",
+          "png64": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/payzapp_64.png",
+          "png128": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/payzapp_128.png"
         },
         {
           "slug": "airtel",
@@ -1023,10 +1023,10 @@
             "india",
             "upi"
           ],
-          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/airtel.svg",
-          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/airtel.png",
-          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/airtel.png",
-          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/airtel.png"
+          "svg": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/airtel.svg",
+          "png32": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/airtel_32.png",
+          "png64": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/airtel_64.png",
+          "png128": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/airtel_128.png"
         },
         {
           "slug": "jio",
@@ -1035,10 +1035,10 @@
             "india",
             "upi"
           ],
-          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/jio.svg",
-          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/jio.png",
-          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/jio.png",
-          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/jio.png"
+          "svg": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/jio.svg",
+          "png32": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/jio_32.png",
+          "png64": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/jio_64.png",
+          "png128": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/jio_128.png"
         },
         {
           "slug": "fampay",
@@ -1083,10 +1083,10 @@
             "india",
             "upi"
           ],
-          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/mobikwik.svg",
-          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/mobikwik.png",
-          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/mobikwik.png",
-          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/mobikwik.png"
+          "svg": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/mobikwik.svg",
+          "png32": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/mobikwik_32.png",
+          "png64": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/mobikwik_64.png",
+          "png128": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/mobikwik_128.png"
         },
         {
           "slug": "freecharge",
@@ -1095,10 +1095,10 @@
             "india",
             "upi"
           ],
-          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/svg/freecharge.svg",
-          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/32/freecharge.png",
-          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/64/freecharge.png",
-          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/upi/128/freecharge.png"
+          "svg": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/freecharge.svg",
+          "png32": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/freecharge_32.png",
+          "png64": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/freecharge_64.png",
+          "png128": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/upi/freecharge_128.png"
         },
         {
           "slug": "slice",
@@ -1263,18 +1263,6 @@
           "png128": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/wallets/ola_128.png"
         },
         {
-          "slug": "paypal",
-          "name": "PayPal",
-          "tags": [
-            "global",
-            "wallet"
-          ],
-          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/svg/paypal.svg",
-          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/32/paypal.png",
-          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/64/paypal.png",
-          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/wallet/128/paypal.png"
-        },
-        {
           "slug": "payzapp",
           "name": "PayZapp",
           "tags": [
@@ -1383,10 +1371,10 @@
             "india",
             "bnpl"
           ],
-          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/svg/mobikwik.svg",
-          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/32/mobikwik.png",
-          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/64/mobikwik.png",
-          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/paylater/128/mobikwik.png"
+          "svg": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/paylater/mobikwik.svg",
+          "png32": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/paylater/mobikwik_32.png",
+          "png64": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/paylater/mobikwik_64.png",
+          "png128": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/paylater/mobikwik_128.png"
         },
         {
           "slug": "ringpaylater",
@@ -1461,10 +1449,10 @@
             "india",
             "emi"
           ],
-          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/svg/hdfc.svg",
-          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/32/hdfc.png",
-          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/64/hdfc.png",
-          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/128/hdfc.png"
+          "svg": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/hdfc.svg",
+          "png32": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/hdfc_32.png",
+          "png64": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/hdfc_64.png",
+          "png128": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/hdfc_128.png"
         },
         {
           "slug": "kotak",
@@ -1473,10 +1461,10 @@
             "india",
             "emi"
           ],
-          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/svg/kotak.svg",
-          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/32/kotak.png",
-          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/64/kotak.png",
-          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/128/kotak.png"
+          "svg": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/kotak.svg",
+          "png32": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/kotak_32.png",
+          "png64": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/kotak_64.png",
+          "png128": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/kotak_128.png"
         },
         {
           "slug": "idfc",
@@ -1485,10 +1473,10 @@
             "india",
             "emi"
           ],
-          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/svg/idfc.svg",
-          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/32/idfc.png",
-          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/64/idfc.png",
-          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/128/idfc.png"
+          "svg": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/idfc.svg",
+          "png32": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/idfc_32.png",
+          "png64": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/idfc_64.png",
+          "png128": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/idfc_128.png"
         },
         {
           "slug": "icici",
@@ -1497,10 +1485,10 @@
             "india",
             "emi"
           ],
-          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/svg/icici.svg",
-          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/32/icici.png",
-          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/64/icici.png",
-          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/128/icici.png"
+          "svg": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/icici.svg",
+          "png32": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/icici_32.png",
+          "png64": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/icici_64.png",
+          "png128": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/icici_128.png"
         },
         {
           "slug": "federal",
@@ -1509,10 +1497,10 @@
             "india",
             "emi"
           ],
-          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/svg/federal.svg",
-          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/32/federal.png",
-          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/64/federal.png",
-          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/cardless/128/federal.png"
+          "svg": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/federal.svg",
+          "png32": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/federal_32.png",
+          "png64": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/federal_64.png",
+          "png128": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/cardless/federal_128.png"
         },
         {
           "slug": "tvscredit",
@@ -1587,10 +1575,10 @@
             "india",
             "gateway"
           ],
-          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/svg/paytm.svg",
-          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/32/paytm.png",
-          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/64/paytm.png",
-          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/128/paytm.png"
+          "svg": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/aggregators/paytm.svg",
+          "png32": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/aggregators/paytm_32.png",
+          "png64": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/aggregators/paytm_64.png",
+          "png128": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/aggregators/paytm_128.png"
         },
         {
           "slug": "phonepe",
@@ -1599,10 +1587,10 @@
             "india",
             "gateway"
           ],
-          "svg": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/svg/phonepe.svg",
-          "png32": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/32/phonepe.png",
-          "png64": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/64/phonepe.png",
-          "png128": "https://cashfreelogo.cashfree.com/assets_images/pg/pa/128/phonepe.png"
+          "svg": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/aggregators/phonepe.svg",
+          "png32": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/aggregators/phonepe_32.png",
+          "png64": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/aggregators/phonepe_64.png",
+          "png128": "https://cdn.jsdelivr.net/gh/deesenapati/finance-icons-registry@main/icons/aggregators/phonepe_128.png"
         },
         {
           "slug": "techprocess",
