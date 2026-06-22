@@ -1,0 +1,15 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_20_1030)">
+<rect width="128" height="128" fill="white"/>
+<path d="M128 0H0V128H128V0Z" fill="#DA241A"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M17.2974 17.2974H53.6736V24.8217L45.0595 24.8563L63.4465 43.0011L42.4649 63.8617L24.8736 46.4087V53.5006H17.2974V17.2974Z" fill="#FEFEFE"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M109.819 17.2969H73.4605V24.8212L82.0572 24.8558L63.6875 43.0007L84.6518 63.8612L102.243 46.4082V53.5001H109.819V17.2969Z" fill="#FEFEFE"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M17.2969 109.838H53.6731V102.314L45.059 102.279L63.4461 84.1172L42.4644 63.2739L24.8731 80.7096V73.6177H17.2969V109.838Z" fill="#FEFEFE"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M109.819 109.838H73.4605V102.313L82.0572 102.279L63.6875 84.1167L84.6518 63.2734L102.243 80.7091V73.6172H109.819V109.838Z" fill="#FEFEFE"/>
+</g>
+<defs>
+<clipPath id="clip0_20_1030">
+<rect width="128" height="128" fill="white"/>
+</clipPath>
+</defs>
+</svg>
